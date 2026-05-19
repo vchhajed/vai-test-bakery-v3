@@ -1,0 +1,383 @@
+{
+  "navbar": {
+    "logoTagline": "Crumb & Co.",
+    "navLinks": [
+      {
+        "href": "#about",
+        "label": "About"
+      },
+      {
+        "href": "#products",
+        "label": "Products"
+      },
+      {
+        "href": "#brands",
+        "label": "Specialities"
+      },
+      {
+        "href": "#cases",
+        "label": "Custom Cakes"
+      },
+      {
+        "href": "#clients",
+        "label": "Reviews"
+      }
+    ],
+    "ctaLabel": "Order Now"
+  },
+  "categories": [
+    {
+      "label": "Signature Breads",
+      "title": "Sourdough &\nWhole Grain",
+      "img": "https://source.unsplash.com/1600x900/?bakery%2Cbread%2Cfresh&sig=0",
+      "desc": "Artisan sourdough loaves crafted with traditional stone-oven baking and locally sourced flour for authentic flavor and texture."
+    },
+    {
+      "label": "French Pastries",
+      "title": "Butter Croissants\n& Laminated Dough",
+      "img": "https://source.unsplash.com/1600x900/?coffee%2Ccafe%2Ccozy&sig=1",
+      "desc": "Hand-folded butter croissants and delicate pastries made fresh daily using premium local butter and time-honored French techniques."
+    },
+    {
+      "label": "Celebration Cakes",
+      "title": "Custom Cake\nDesign Studio",
+      "img": "https://source.unsplash.com/1600x900/?pastry%2Cdessert%2Cartisan&sig=2",
+      "desc": "Bespoke celebration cakes designed to your vision, crafted with locally sourced ingredients and personalized touches for every occasion."
+    }
+  ],
+  "theme": {
+    "primary": "#c8a97e",
+    "primaryDark": "#c8a97e",
+    "secondary": "#1B2A3B",
+    "secondaryLight": "#243550"
+  },
+  "branding": {
+    "logoUrl": "",
+    "logoText": "Crumb & Co.",
+    "headingFont": "Nunito",
+    "bodyFont": "Lato",
+    "selectedPalette": "steel-midnight"
+  },
+  "hero": {
+    "badge": "SINCE 2010",
+    "title": "Artisan Breads & Cakes\nBaked with Heart.",
+    "subtitle": "Handcrafted Goodness from Local Ingredients.",
+    "phone": "+91 98765 43210",
+    "ctaText": "Get in Touch",
+    "stats": [
+      {
+        "num": "14+",
+        "label": "Years Baking"
+      },
+      {
+        "num": "100%",
+        "label": "Local Sourced"
+      },
+      {
+        "num": "Daily",
+        "label": "Fresh Batches"
+      }
+    ]
+  },
+  "about": {
+    "sectionLabel": "About Crumb & Co.",
+    "heading": "Neighborhood Bakery with a Passion for Tradition.",
+    "description": "Crumb & Co. is a cozy artisan bakery nestled in Koregaon Park, Pune, dedicated to the art of traditional baking. Founded on the principle that great bread and pastries come from quality ingredients and time-honored techniques, we hand-select every ingredient from local farmers and suppliers. Our stone-oven baking method brings out the deep flavors and beautiful crust that sourdough is meant to have. Whether you're craving a crusty loaf, buttery croissants, or a custom celebration cake, every item is crafted fresh daily with care, integrity, and a commitment to neighborhood excellence.",
+    "checklist": [
+      "100% Locally Sourced Ingredients",
+      "Traditional Stone-Oven Baking",
+      "Custom Cake Design Studio",
+      "Fresh Daily Production"
+    ],
+    "vision": "To be Pune's most-loved neighborhood bakery, known for exceptional quality, authentic flavors, and the joy we bring to every table.",
+    "mission": "To craft exceptional breads, pastries, and cakes using locally sourced ingredients and traditional methods, building lasting relationships with our community through the simple warmth of fresh-baked goodness."
+  },
+  "why": {
+    "sectionLabel": "Why Choose Crumb & Co.?",
+    "heading": "What Makes Us Special",
+    "items": [
+      {
+        "title": "100% Locally Sourced Ingredients"
+      },
+      {
+        "title": "Traditional Stone-Oven Baking Methods"
+      },
+      {
+        "title": "Custom Cake Design Studio"
+      },
+      {
+        "title": "Daily Fresh Batches"
+      },
+      {
+        "title": "Authentic Sourdough Expertise"
+      },
+      {
+        "title": "Neighborhood Quality & Care"
+      }
+    ]
+  },
+  "certifications": {
+    "sectionLabel": "Our Commitments & Quality",
+    "heading": "Baked with Standards We Stand By",
+    "items": [
+      {
+        "num": "01",
+        "title": "Local Sourcing Partnership with Pune Farmers"
+      },
+      {
+        "num": "02",
+        "title": "Traditional Stone-Oven Baking Certification"
+      },
+      {
+        "num": "03",
+        "title": "Artisan Quality Control for Every Batch"
+      }
+    ]
+  },
+  "services": {
+    "sectionLabel": "Our Bakery Services",
+    "heading": "Crafted for Every Moment",
+    "items": [
+      {
+        "title": "Custom Celebration Cakes",
+        "desc": "Work with our design studio to create a personalized cake for birthdays, weddings, anniversaries, and special events. Made fresh to order."
+      },
+      {
+        "title": "Daily Fresh Sourdough & Breads",
+        "desc": "Hand-shaped loaves baked fresh each morning in our stone oven. Available in single portions and bulk orders for catering needs."
+      },
+      {
+        "title": "Seasonal Pastry Collections",
+        "desc": "Rotating selection of croissants, Danish pastries, tarts, and savory bakes that celebrate local flavors and seasonal ingredients."
+      }
+    ]
+  },
+  "brands": [
+    "Local Wheat Farmers Collective",
+    "Pune Dairy Cooperative",
+    "Koregaon Park Farmer's Market",
+    "Heritage Grain Mills",
+    "Local Honey Producers",
+    "Regional Spice Traders",
+    "Community-Supported Agriculture Program",
+    "Organic Produce Network",
+    "Artisan Butter Makers",
+    "Fair Trade Chocolate Suppliers",
+    "Local Coffee Roasters",
+    "Regional Jam & Preserve Makers",
+    "Neighborhood Egg Farms",
+    "Pune Valley Fruit Growers",
+    "Traditional Bakery Supply Guild"
+  ],
+  "caseStudies": [
+    {
+      "num": "01",
+      "title": "Sharma Wedding Reception",
+      "client": "Client: Priya & Rohan Sharma",
+      "project": "Custom Three-Tier Celebration Cake",
+      "desc": "We designed and crafted a stunning three-tier custom cake for Priya and Rohan's wedding reception, featuring locally sourced ingredients and personalized decoration matching their theme. The cake served 150 guests and received rave reviews for both flavor and presentation. This 6-month consultation project showcased our ability to deliver excellence for life's biggest moments."
+    },
+    {
+      "num": "02",
+      "title": "Corporate Team Meetings",
+      "client": "Client: TechStart Pune (Ongoing)",
+      "project": "Weekly Fresh Pastry & Sourdough Supply",
+      "desc": "For the past two years, we've been supplying fresh croissants, Danish pastries, and sourdough loaves to TechStart Pune for their weekly team meetings. Our consistent quality and reliable early-morning delivery have made us their go-to partner for office breakfast solutions."
+    },
+    {
+      "num": "03",
+      "title": "Local Farmers' Market",
+      "client": "6-Year Partnership",
+      "project": "Weekend Artisan Bread Stall",
+      "desc": "We've maintained a beloved stall at the Koregaon Park Farmers' Market for six years, where neighborhood families come for their weekend sourdough and seasonal pastries. This ongoing partnership has helped us build deep roots in our community."
+    },
+    {
+      "num": "04",
+      "title": "School Annual Event",
+      "client": "₹2 Lakh Catering Project",
+      "project": "Custom Celebration Cakes & Pastry Platters",
+      "desc": "We catered to the Modern Academy's 400-person annual gala, delivering six custom celebration cakes, pastry platters, and fresh bread selections. Our quality and presentation helped make their event memorable."
+    },
+    {
+      "num": "05",
+      "title": "Gift Box Collections",
+      "client": "3-Year Partnership",
+      "project": "Corporate & Personal Gift Boxes",
+      "desc": "We've been creating curated gift boxes of our finest sourdough, croissants, and seasonal pastries for corporate clients and individuals who want to share artisan quality with loved ones."
+    },
+    {
+      "num": "06",
+      "title": "Neighborhood Birthday Club",
+      "client": "2-Year Community Program",
+      "project": "Custom Cake Design for Every Celebration",
+      "desc": "We began our Birthday Club program two years ago, offering neighbors special pricing on custom celebration cakes. We've now designed over 100 cakes for local celebrations, becoming part of the community's special moments."
+    }
+  ],
+  "clients": [
+    "TechStart Pune",
+    "Modern Academy",
+    "Koregaon Park Community Center",
+    "Local Farmers Market Collective",
+    "Pune Book Club Network",
+    "The Yoga Studio Koregaon Park",
+    "Westside Apartments Residents",
+    "Local Catering Companies",
+    "Neighborhood Restaurants",
+    "Community Coffee Meetups",
+    "Corporate Office Networks",
+    "Wedding Planning Agencies",
+    "Local Event Coordinators",
+    "Gift Box Retailers"
+  ],
+  "contact": {
+    "sectionLabel": "Reach Out to Crumb & Co.",
+    "heading": "Order Your Fresh Baked Goodness",
+    "subheading": "Call, email, or visit us in person to place orders for custom cakes, daily breads, pastries, and catering. We're here Tuesday to Sunday, 7am to 7pm.",
+    "phone": "+91 98765 43210",
+    "email": "hello@crumbandco.in",
+    "address": "12 Baker Street, Koregaon Park, Pune 411001",
+    "businessType": "Artisan Bakery"
+  },
+  "footer": {
+    "brandName": "Crumb & Co.",
+    "tagline": "Handcrafted artisan breads, pastries, and custom celebration cakes made with locally sourced ingredients and traditional baking methods since 2010.",
+    "presentedBy": "Bakery Team",
+    "presentedEmail": "hello@crumbandco.in",
+    "presentedPhone": "+91 98765 43210",
+    "copyright": "© 2026 Crumb & Co.. All rights reserved.",
+    "ctaText": "Get in Touch"
+  },
+  "products": {
+    "sectionLabel": "Our Menu & Products",
+    "heading": "Fresh Baked Daily",
+    "flat": [
+      {
+        "title": "Sourdough Loaf",
+        "desc": "Hand-shaped artisan sourdough with deep flavor and perfect crust, baked fresh in our stone oven.",
+        "img": "https://source.unsplash.com/1600x900/?food%2Ctable%2Cdelicious&sig=3"
+      },
+      {
+        "title": "Whole Grain Loaf",
+        "desc": "Hearty blend of locally sourced whole grains with seeds and natural sweetness.",
+        "img": "https://source.unsplash.com/1600x900/?restaurant%2Cmeal%2Cplate&sig=4"
+      },
+      {
+        "title": "Focaccia",
+        "desc": "Traditional Italian-style flatbread drizzled with olive oil and rosemary from local herbs.",
+        "img": "https://source.unsplash.com/1600x900/?chef%2Ckitchen%2Ccooking&sig=5"
+      },
+      {
+        "title": "Rye Bread",
+        "desc": "Dense and flavorful rye loaf with a subtle tanginess, perfect for sandwiches.",
+        "img": "https://source.unsplash.com/1600x900/?cafe%2Cinterior%2Cwarm&sig=6"
+      }
+    ],
+    "tubular": [
+      {
+        "title": "Butter Croissant",
+        "desc": "Flaky, hand-folded croissants made with premium local butter, baked fresh every morning.",
+        "img": "https://source.unsplash.com/1600x900/?ingredients%2Cfresh%2Corganic&sig=7"
+      },
+      {
+        "title": "Chocolate Croissant",
+        "desc": "Classic pain au chocolat with dark chocolate and buttery layers.",
+        "img": "https://source.unsplash.com/1600x900/?bakery%2Cbread%2Cfresh&sig=0"
+      },
+      {
+        "title": "Almond Croissant",
+        "desc": "Croissant topped with almond cream and sliced local almonds.",
+        "img": "https://source.unsplash.com/1600x900/?coffee%2Ccafe%2Ccozy&sig=1"
+      }
+    ],
+    "structural": [
+      {
+        "title": "Custom Celebration Cake",
+        "desc": "Personalized cake design for birthdays, weddings, and special occasions. Work with our design studio.",
+        "img": "https://source.unsplash.com/1600x900/?pastry%2Cdessert%2Cartisan&sig=2"
+      },
+      {
+        "title": "Chocolate Cake",
+        "desc": "Rich, moist chocolate cake made with locally sourced cocoa and fresh eggs.",
+        "img": "https://source.unsplash.com/1600x900/?food%2Ctable%2Cdelicious&sig=3"
+      },
+      {
+        "title": "Vanilla Sponge Cake",
+        "desc": "Classic light and fluffy vanilla sponge, perfect for customization and celebrations.",
+        "img": "https://source.unsplash.com/1600x900/?restaurant%2Cmeal%2Cplate&sig=4"
+      },
+      {
+        "title": "Carrot Cake",
+        "desc": "Moist carrot cake with walnuts and cream cheese frosting made from local ingredients.",
+        "img": "https://source.unsplash.com/1600x900/?chef%2Ckitchen%2Ccooking&sig=5"
+      },
+      {
+        "title": "Cheesecake",
+        "desc": "Creamy New York-style cheesecake with a buttery sourdough crust.",
+        "img": "https://source.unsplash.com/1600x900/?cafe%2Cinterior%2Cwarm&sig=6"
+      },
+      {
+        "title": "Seasonal Fruit Tart",
+        "desc": "Fresh fruit tart with pastry cream, featuring seasonal local fruits.",
+        "img": "https://source.unsplash.com/1600x900/?ingredients%2Cfresh%2Corganic&sig=7"
+      }
+    ],
+    "roofing": [
+      {
+        "title": "Danish Pastry",
+        "desc": "Flaky laminated pastry filled with jam, custard, or fruit, baked fresh daily.",
+        "img": "https://source.unsplash.com/1600x900/?bakery%2Cbread%2Cfresh&sig=0"
+      },
+      {
+        "title": "Cinnamon Roll",
+        "desc": "Soft, spiral pastry with cinnamon sugar and vanilla glaze, warm from the oven.",
+        "img": "https://source.unsplash.com/1600x900/?coffee%2Ccafe%2Ccozy&sig=1"
+      },
+      {
+        "title": "Croissant aux Amandes",
+        "desc": "Delicate French pastry with almond cream and toasted almond slivers.",
+        "img": "https://source.unsplash.com/1600x900/?pastry%2Cdessert%2Cartisan&sig=2"
+      },
+      {
+        "title": "Apple Turnover",
+        "desc": "Buttery puff pastry with spiced local apples and a hint of cinnamon.",
+        "img": "https://source.unsplash.com/1600x900/?food%2Ctable%2Cdelicious&sig=3"
+      }
+    ],
+    "accessories": [
+      {
+        "title": "Coffee & Beverages",
+        "desc": "Freshly brewed local coffee, tea, and seasonal beverages to pair with your pastry.",
+        "img": "https://source.unsplash.com/1600x900/?restaurant%2Cmeal%2Cplate&sig=4"
+      },
+      {
+        "title": "Artisan Bread Bundle",
+        "desc": "Curated selection of our finest breads for catering and family meals.",
+        "img": "https://source.unsplash.com/1600x900/?chef%2Ckitchen%2Ccooking&sig=5"
+      },
+      {
+        "title": "Gift Box Collection",
+        "desc": "Beautifully packaged assortment of breads, croissants, and pastries for gifting.",
+        "img": "https://source.unsplash.com/1600x900/?cafe%2Cinterior%2Cwarm&sig=6"
+      },
+      {
+        "title": "Seasonal Specialty Items",
+        "desc": "Limited-edition bakes featuring local seasonal fruits and ingredients.",
+        "img": "https://source.unsplash.com/1600x900/?ingredients%2Cfresh%2Corganic&sig=7"
+      },
+      {
+        "title": "Custom Cake Design Consultation",
+        "desc": "Book a design session with our cake studio for your perfect celebration cake.",
+        "img": "https://source.unsplash.com/1600x900/?bakery%2Cbread%2Cfresh&sig=0"
+      },
+      {
+        "title": "Catering & Bulk Orders",
+        "desc": "Custom orders for events, corporate meetings, and celebrations. Minimum 48 hours notice.",
+        "img": "https://source.unsplash.com/1600x900/?coffee%2Ccafe%2Ccozy&sig=1"
+      }
+    ]
+  },
+  "cta": {
+    "label": "Get in Touch",
+    "buttonText": "Get in Touch"
+  }
+}
